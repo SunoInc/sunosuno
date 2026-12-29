@@ -1,0 +1,266 @@
+{
+ "ja": {
+  "name": "脱出ゲーム 姫路",
+  "subtitle": "桜の城下町、からくり屋敷の謎解き",
+  "promo": "背後で、門が閉まった。桜舞う春の城下町で、からくりの謎を解いて脱出しよう。",
+  "story": [
+   "白い天守、桜の並木、石畳の城下町。",
+   "からくり好きの主に招かれて屋敷町へ入ると、背後で門が閉まった。"
+  ],
+  "goal": "静かな町のあちこちに隠された謎を解いて、姫路の城下町から脱出しよう。",
+  "features": [
+   "特徴",
+   [
+    "春の朝の城下町を、すみずみまで調べて楽しめます",
+    "和のからくりを題材にした謎が10個",
+    "進み具合に合わせたヒントがあるので、行き詰まっても安心です",
+    "気になった場所は写真に残し、見ながら謎を解けます",
+    "メモもゲームの中で取れます。紙とペンはいりません",
+    "進み具合は自動で保存されます"
+   ]
+  ],
+  "how": [
+   "遊び方",
+   [
+    "タップで近づき、もう一度タップで動かす",
+    "画面の三角で移動する、戻る",
+    "手に入れた物は、選んでから使いたい場所をタップ",
+    "電球のボタンでヒントを見る"
+   ]
+  ],
+  "free": "無料で最後まで遊べます。広告を消す「広告削除パック」もあります。",
+  "note": "このゲームは姫路を題材にした作品です。登場する屋敷や人物、物語は架空のものです。",
+  "board": "脱出ゲーム"
+ },
+ "en": {
+  "name": "Escape Game: Himeji",
+  "subtitle": "Himeji’s Clockwork Mansion",
+  "promo": "The gate has closed behind you. Solve the puzzles of a castle town in cherry blossom season and find your way out.",
+  "story": [
+   "A white castle keep, rows of cherry trees, stone-paved lanes.",
+   "Invited by a master of clockwork devices, you step into the old mansion quarter, and the gate closes behind you."
+  ],
+  "goal": "Solve the puzzles hidden around the quiet town and escape from Himeji.",
+  "features": [
+   "Features",
+   [
+    "Explore every corner of a castle town on a spring morning",
+    "10 puzzles inspired by traditional Japanese clockwork",
+    "Hints that follow your progress, so you never stay stuck",
+    "Take photos of anything curious and look at them while you solve",
+    "Write notes inside the game, no pen or paper needed",
+    "Your progress is saved automatically"
+   ]
+  ],
+  "how": [
+   "How to play",
+   [
+    "Tap to move closer, tap again to interact",
+    "Use the triangles to move around and go back",
+    "Select an item, then tap where you want to use it",
+    "Tap the light bulb for a hint"
+   ]
+  ],
+  "free": "Free to play to the very end. An optional Ad Removal Pack is also available.",
+  "note": "This game is inspired by Himeji. The mansion, characters and story are fictional.",
+  "board": "ESCAPE GAME · HIMEJI"
+ },
+ "ko": {
+  "name": "방탈출 히메지",
+  "subtitle": "벚꽃 성하마을, 장치 저택의 수수께끼",
+  "promo": "등 뒤에서 문이 닫혔다. 벚꽃 흩날리는 봄의 성하마을에서 장치의 수수께끼를 풀고 탈출하자.",
+  "story": [
+   "하얀 천수각, 줄지어 선 벚나무, 돌바닥 골목.",
+   "장치를 사랑하는 주인의 초대로 저택 거리에 들어서자, 등 뒤에서 문이 닫혔습니다."
+  ],
+  "goal": "조용한 마을 곳곳에 숨은 수수께끼를 풀고 히메지의 성하마을에서 탈출해 보세요.",
+  "features": [
+   "특징",
+   [
+    "봄날 아침의 성하마을을 구석구석 살펴볼 수 있습니다",
+    "일본 전통 장치를 소재로 한 수수께끼 10개",
+    "진행 상황에 맞춘 힌트가 있어 막혀도 안심",
+    "궁금한 곳은 사진으로 남기고, 보면서 풀 수 있습니다",
+    "메모도 게임 안에서. 종이와 펜이 필요 없습니다",
+    "진행 상황은 자동으로 저장됩니다"
+   ]
+  ],
+  "how": [
+   "플레이 방법",
+   [
+    "탭하면 다가가고, 한 번 더 탭하면 움직입니다",
+    "화면의 삼각형으로 이동하거나 돌아갑니다",
+    "얻은 물건은 선택한 뒤 사용할 곳을 탭하세요",
+    "전구 버튼으로 힌트를 봅니다"
+   ]
+  ],
+  "free": "끝까지 무료로 즐길 수 있습니다. 광고를 없애는 ‘광고 제거 팩’도 있습니다.",
+  "note": "이 게임은 히메지를 소재로 한 작품입니다. 등장하는 저택, 인물, 이야기는 허구입니다.",
+  "board": "방탈출 게임 · 히메지"
+ },
+ "zh-Hans": {
+  "name": "密室逃脱 姬路",
+  "subtitle": "樱花城下町，机关宅邸解谜",
+  "promo": "身后的大门关上了。在樱花飞舞的春日城下町，解开机关之谜，找到离开的路。",
+  "story": [
+   "白色的天守、成排的樱花、石板小路。",
+   "受一位热爱机关的主人邀请，你走进宅邸街，身后的大门却关上了。"
+  ],
+  "goal": "解开藏在宁静小镇各处的谜题，逃出姬路的城下町吧。",
+  "features": [
+   "特色",
+   [
+    "细细探索春日清晨的城下町",
+    "10道以日式机关为主题的谜题",
+    "提示会配合你的进度，卡关也不用担心",
+    "在意的地方可以拍照，边看边解谜",
+    "笔记也能写在游戏里，不需要纸笔",
+    "进度会自动保存"
+   ]
+  ],
+  "how": [
+   "玩法",
+   [
+    "点一下靠近，再点一下操作",
+    "用画面上的三角形移动或返回",
+    "先选中道具，再点击想使用的地方",
+    "点灯泡按钮查看提示"
+   ]
+  ],
+  "free": "可免费玩到最后。另有可去除广告的“去广告包”。",
+  "note": "本游戏以姬路为题材。登场的宅邸、人物与故事均为虚构。",
+  "board": "密室逃脱"
+ },
+ "zh-Hant": {
+  "name": "密室逃脫 姬路",
+  "subtitle": "櫻花城下町，機關宅邸解謎",
+  "promo": "身後的大門關上了。在櫻花飛舞的春日城下町，解開機關之謎，找出離開的路。",
+  "story": [
+   "白色的天守、成排的櫻花、石板小路。",
+   "受一位熱愛機關的主人邀請，你走進宅邸街，身後的大門卻關上了。"
+  ],
+  "goal": "解開藏在寧靜小鎮各處的謎題，逃出姬路的城下町吧。",
+  "features": [
+   "特色",
+   [
+    "細細探索春日清晨的城下町",
+    "10道以日式機關為主題的謎題",
+    "提示會配合你的進度，卡關也不用擔心",
+    "在意的地方可以拍照，邊看邊解謎",
+    "筆記也能寫在遊戲裡，不需要紙筆",
+    "進度會自動儲存"
+   ]
+  ],
+  "how": [
+   "玩法",
+   [
+    "點一下靠近，再點一下操作",
+    "用畫面上的三角形移動或返回",
+    "先選取道具，再點選想使用的地方",
+    "點燈泡按鈕查看提示"
+   ]
+  ],
+  "free": "可免費玩到最後。另有可移除廣告的「移除廣告包」。",
+  "note": "本遊戲以姬路為題材。登場的宅邸、人物與故事均為虛構。",
+  "board": "密室逃脫"
+ },
+ "de": {
+  "name": "Escape Game: Himeji",
+  "subtitle": "Rätsel im Haus der Mechanik",
+  "promo": "Das Tor hat sich hinter dir geschlossen. Löse die Rätsel einer Burgstadt zur Zeit der Kirschblüte und finde den Weg hinaus.",
+  "story": [
+   "Ein weißer Burgturm, Reihen von Kirschbäumen, gepflasterte Gassen.",
+   "Ein Meister der Mechanik hat dich eingeladen. Du betrittst das alte Viertel der Anwesen, und das Tor schließt sich hinter dir."
+  ],
+  "goal": "Löse die Rätsel, die in der stillen Stadt verborgen sind, und entkomme aus Himeji.",
+  "features": [
+   "Merkmale",
+   [
+    "Erkunde jeden Winkel einer Burgstadt an einem Frühlingsmorgen",
+    "10 Rätsel rund um traditionelle japanische Mechanik",
+    "Tipps, die zu deinem Fortschritt passen",
+    "Fotografiere, was dir auffällt, und sieh es dir beim Rätseln an",
+    "Notizen direkt im Spiel, ganz ohne Stift und Papier",
+    "Dein Fortschritt wird automatisch gespeichert"
+   ]
+  ],
+  "how": [
+   "So wird gespielt",
+   [
+    "Tippen, um näher heranzugehen, erneut tippen, um etwas zu bewegen",
+    "Mit den Dreiecken gehst du weiter oder zurück",
+    "Gegenstand auswählen und dann auf die gewünschte Stelle tippen",
+    "Die Glühbirne zeigt dir einen Tipp"
+   ]
+  ],
+  "free": "Bis zum Ende kostenlos spielbar. Optional gibt es ein Paket, das die Werbung entfernt.",
+  "note": "Dieses Spiel ist von Himeji inspiriert. Anwesen, Figuren und Handlung sind frei erfunden.",
+  "board": "ESCAPE GAME · HIMEJI"
+ },
+ "es": {
+  "name": "Escape Game: Himeji",
+  "subtitle": "Misterio en la villa mecánica",
+  "promo": "La puerta se ha cerrado a tu espalda. Resuelve los enigmas de una ciudad con castillo entre cerezos en flor y encuentra la salida.",
+  "story": [
+   "Un castillo blanco, hileras de cerezos, callejuelas de piedra.",
+   "Invitado por un maestro de los mecanismos, entras en el antiguo barrio de mansiones y la puerta se cierra a tu espalda."
+  ],
+  "goal": "Resuelve los enigmas ocultos en la tranquila ciudad y escapa de Himeji.",
+  "features": [
+   "Características",
+   [
+    "Explora cada rincón de la ciudad en una mañana de primavera",
+    "10 enigmas inspirados en los mecanismos tradicionales japoneses",
+    "Pistas que se adaptan a tu progreso",
+    "Haz fotos de lo que te llame la atención y consúltalas mientras piensas",
+    "Toma notas dentro del juego, sin papel ni lápiz",
+    "El progreso se guarda automáticamente"
+   ]
+  ],
+  "how": [
+   "Cómo se juega",
+   [
+    "Toca para acercarte y vuelve a tocar para interactuar",
+    "Usa los triángulos para moverte o volver",
+    "Elige un objeto y toca el lugar donde quieras usarlo",
+    "Toca la bombilla para ver una pista"
+   ]
+  ],
+  "free": "Se puede jugar gratis hasta el final. También hay un paquete opcional que elimina los anuncios.",
+  "note": "Este juego está inspirado en Himeji. La mansión, los personajes y la historia son ficticios.",
+  "board": "JUEGO DE ESCAPE · HIMEJI"
+ },
+ "fr": {
+  "name": "Escape Game : Himeji",
+  "subtitle": "Énigmes au manoir mécanique",
+  "promo": "La porte s’est refermée derrière vous. Résolvez les énigmes d’une cité fortifiée sous les cerisiers en fleurs et trouvez la sortie.",
+  "story": [
+   "Un donjon blanc, des rangées de cerisiers, des ruelles pavées.",
+   "Un maître des mécanismes vous a invité. Vous entrez dans le vieux quartier des demeures, et la porte se referme derrière vous."
+  ],
+  "goal": "Résolvez les énigmes cachées dans la ville paisible et échappez-vous de Himeji.",
+  "features": [
+   "Points forts",
+   [
+    "Explorez chaque recoin de la ville par un matin de printemps",
+    "10 énigmes inspirées des mécanismes traditionnels japonais",
+    "Des indices adaptés à votre progression",
+    "Photographiez ce qui vous intrigue et consultez-le en réfléchissant",
+    "Prenez des notes dans le jeu, sans papier ni crayon",
+    "La progression est enregistrée automatiquement"
+   ]
+  ],
+  "how": [
+   "Comment jouer",
+   [
+    "Touchez pour vous approcher, touchez encore pour interagir",
+    "Utilisez les triangles pour vous déplacer ou revenir",
+    "Sélectionnez un objet, puis touchez l’endroit où l’utiliser",
+    "Touchez l’ampoule pour obtenir un indice"
+   ]
+  ],
+  "free": "Jouable gratuitement jusqu’à la fin. Un pack facultatif permet de supprimer les publicités.",
+  "note": "Ce jeu s’inspire de Himeji. Le manoir, les personnages et l’histoire sont fictifs.",
+  "board": "ESCAPE GAME · HIMEJI"
+ }
+}
