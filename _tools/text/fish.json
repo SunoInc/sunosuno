@@ -1,0 +1,30 @@
+{
+ "ja": {
+  "title": "Fish | 記号でできた、小さな水槽",
+  "desc": "記号でできた生き物にエサをやって、毎日少しずつ育てる水槽アプリ。",
+  "lead": "記号でできた、小さな水槽。",
+  "sub": "エサをやって、毎日少しずつ育てるアプリです。",
+  "hint": "水槽をタップすると、エサが落ちます。",
+  "canvas": "記号でできた魚とクラゲが泳ぎ、底をカニと巻貝が歩く水槽",
+  "grow": ["食べた分だけ、大きくなる", "落ちてきたエサを、魚が自分で食べにきます。お腹のふくらみはしばらくすると戻りますが、育った大きさはそのまま残ります。食べすぎると、少しのあいだエサを食べません。", "魚をタップすると、にっこりしてしっぽを振ります。"],
+  "evolve": ["育つと、姿が変わる", "十分に育つと、まだ見ていない姿のどれかに進化する生き物がいます。進化したあとは、また1日目から育てられます。", "classicが進化する、3つの姿の影"],
+  "list": ["9種類の生き物", "classicは最初から無料で育てられます。残りの8種類は、一度きりの購入でまとめて開放できます。月額料金はありません。", "同時に泳ぐのは2匹まで。カニと巻貝は底を歩いて、食べ残しやフンを食べて水をきれいに保ちます。"],
+  "widget": ["ホーム画面とロック画面にも", "育てている生き物と、その大きさ、一緒に過ごした日数を、ウィジェットで見られます。", "ウィジェットの見本"],
+  "data": ["広告はありません", "トラッキングもアクセス解析も使っていません。ログインしなくても遊べて、AppleかGoogleのアカウントでログインすると、ほかの端末でも続きから育てられます。"],
+  "store": "App Storeで見る", "privacy": "プライバシーポリシー", "terms": "利用規約", "contact": "お問い合わせ"
+ },
+ "en": {
+  "title": "Fish | A little aquarium made of symbols",
+  "desc": "An aquarium app where you feed creatures made of symbols and raise them a little every day.",
+  "lead": "A little aquarium made of symbols.",
+  "sub": "Feed your creatures and raise them a little every day.",
+  "hint": "Tap the water to drop some food.",
+  "canvas": "An aquarium where a fish and a jellyfish made of symbols swim while a crab and a sea snail walk along the bottom",
+  "grow": ["Every bite helps them grow", "Drop some food and the fish come to eat it. A full belly shrinks back after a while, but the size they have grown to stays. If they eat too much, they stop eating for a little while.", "Tap a fish and it smiles and wags its tail."],
+  "evolve": ["Grown creatures change form", "Once fully fed, some creatures evolve into a form you haven’t discovered yet. After that, you can raise the original again from day 1.", "Silhouettes of the three forms classic can evolve into"],
+  "list": ["Nine creatures", "You can raise classic for free from the start. A single one-time purchase unlocks the other eight. There is no subscription.", "Up to two can swim at a time. The crab and the sea snail roam the bottom, eating leftovers and droppings to keep the water clean."],
+  "widget": ["On your Home Screen and Lock Screen", "Widgets show your creatures, their size, and how many days you’ve spent together.", "Example of a widget"],
+  "data": ["No ads", "There is no tracking and no analytics. You can play without signing in, or sign in with Apple or Google to carry on raising your creatures on another device."],
+  "store": "View on the App Store", "privacy": "Privacy Policy", "terms": "Terms of Use", "contact": "Contact"
+ }
+}
