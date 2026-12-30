@@ -10,7 +10,7 @@ from html import escape as e
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://sunoinc.github.io/sunosuno/"
+SITE = "https://sunosuno.jp/sunosuno/"
 APP_ID = {"fish": "", "himeji": ""}
 
 CURRENT = ' aria-current="page"'
