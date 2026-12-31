@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://sunosuno.jp/sunosuno/"
-APP_ID = {"fish": "6852492329", "himeji": ""}
+APP_ID = {"fish": "6852492329", "himeji": "6853162241"}
 
 CURRENT = ' aria-current="page"'
 LANGS = {"ja": "日本語", "en": "English", "ko": "한국어", "zh-Hans": "简体中文", "zh-Hant": "繁體中文",
